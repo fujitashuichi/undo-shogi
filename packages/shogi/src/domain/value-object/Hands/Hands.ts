@@ -1,6 +1,6 @@
-import type { Side } from "#schemas/primitive/players.js";
-import type { NormalPieceKind } from "#schemas/primitive/piece.js";
-import type { PieceRecord } from "#schemas/structural/pieceRecord.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
+import type { PieceRecord } from "#/schemas/structural/pieceRecord.js";
 
 
 export class Hands {

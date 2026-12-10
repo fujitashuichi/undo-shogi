@@ -4,9 +4,9 @@ import { ShogiPieceNormal } from "../../../../value-object/Piece/Piece.js";
 import { isChecked } from "../../validators/checkmate/isChecked.js";
 import { legalDropPositions_IgnoreDropPawnMate } from "./ignoreDropPawnMate.js";
 import { legalMovePositions } from "../legalMovePositions/legalMovePositions.js";
-import type { Side } from "#schemas/primitive/players.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import type { NormalPieceKind } from "#schemas/primitive/piece.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
 
 
 export const isPawnMateDrop = (board: Board, hands: Hands, side: Side, position: Position, pieceKind: NormalPieceKind): boolean => {

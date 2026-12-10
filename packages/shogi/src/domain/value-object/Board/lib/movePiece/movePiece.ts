@@ -1,4 +1,4 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import { Board } from "../../Board.js";
 import { moveValidator } from "./validators/moveValidator.js";
 import { MovementError } from "../../../errors/movementErrors.js";

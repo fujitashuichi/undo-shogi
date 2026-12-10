@@ -1,8 +1,8 @@
 import { logger } from "@packages/tools";
 import type { Board } from "../../../Board.js";
 import type { ShogiPiece } from "../../../../Piece/Piece.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import type { Side } from "#schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import type { Side } from "#/schemas/primitive/players.js";
 import { pieceMotionValidator } from "../../../../Piece/validators/motionValidator/index.js";
 import { MovementError } from "../../../../errors/movementErrors.js";
 import { isInPromotionZone } from "../../../../lib/positions/isInArea/isInPromotionZone.js";

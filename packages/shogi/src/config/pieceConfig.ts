@@ -1,5 +1,5 @@
-import type { Side } from "#schemas/primitive/players.js";
-import type { ShogiPiece } from "#domain/value-object/Piece/Piece.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { ShogiPiece } from "#/domain/value-object/Piece/Piece.js";
 import { motionMap } from "./motions/motionMap.js";
 import type { PieceConfig } from "./config.js";
 

@@ -3,9 +3,9 @@ import type { Board } from "../../../../value-object/Board/Board.js";
 import { ShogiPieceNormal } from "../../../../value-object/Piece/Piece.js";
 import { allPositionInBoard } from "../../../lib/positions/positionsUnderAttack/allPositionsInBoard.js";
 import { isChecked } from "../../validators/checkmate/isChecked.js";
-import type { NormalPieceKind } from "#schemas/primitive/piece.js";
-import type { Side } from "#schemas/primitive/players.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 
 const byPiece = (board: Board, hands: Hands, kind: NormalPieceKind, side: Side): Position[] => {

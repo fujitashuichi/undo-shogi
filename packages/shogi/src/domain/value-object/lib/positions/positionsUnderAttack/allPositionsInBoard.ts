@@ -1,5 +1,5 @@
-import { boardConfig } from "#config/boardConfig.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import { boardConfig } from "#/config/boardConfig.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 const boardSize = boardConfig.boardSize;
 

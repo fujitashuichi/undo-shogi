@@ -1,8 +1,8 @@
-import type { Side } from "#schemas/primitive/players.js";
-import type { PieceKind } from "#schemas/primitive/piece.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { PieceKind } from "#/schemas/primitive/piece.js";
 import { motionMap } from "./motions/motionMap.js";
 import type { ShogiPiece } from "./Piece.js";
-import type { PieceConfig } from "#config/config.js";
+import type { PieceConfig } from "#/config/config.js";
 
 
 export const calcPieceMotion = (side: Side, pieceKind: PieceKind): ShogiPiece["motion"] => {

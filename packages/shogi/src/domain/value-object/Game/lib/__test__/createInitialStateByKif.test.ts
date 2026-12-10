@@ -1,9 +1,9 @@
 import { describe, it } from "vitest";
 import { createInitialStateByKif } from "../kif/createInitialStateByKif.js";
-import { vitest_checkSquares } from "#tools/vitest/checkSquares.js";
-import { hirateSquares } from "#domain/value-object/Board/squares/hirateSquares.js";
-import { kakuOchiSquares } from "#domain/value-object/Board/squares/kakuOchiSquares.js";
-import { tenOchiSquares } from "#domain/value-object/Board/squares/tenOchiSquares.js";
+import { vitest_checkSquares } from "#/tools/vitest/checkSquares.js";
+import { hirateSquares } from "#/domain/value-object/Board/squares/hirateSquares.js";
+import { kakuOchiSquares } from "#/domain/value-object/Board/squares/kakuOchiSquares.js";
+import { tenOchiSquares } from "#/domain/value-object/Board/squares/tenOchiSquares.js";
 
 
 

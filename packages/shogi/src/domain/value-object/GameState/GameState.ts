@@ -1,5 +1,5 @@
-import type { Side } from "#schemas/primitive/players.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import { Board } from "../../value-object/Board/Board.js";
 import { Hands } from "../../value-object/Hands/Hands.js";
 import { isChecked } from "./validators/checkmate/isChecked.js";
@@ -8,7 +8,7 @@ import { handicapInitializers } from "./handicapInitializers.js";
 import { MovementError } from "../errors/movementErrors.js";
 import { positionValidator } from "./validators/positionValidator.js";
 import { gameState_movePiece } from "./movePiece/movePiece.js";
-import type { NormalPieceKind } from "#schemas/primitive/piece.js";
+import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
 import { gameState_dropPiece } from "./dropPiece/dropPiece.js";
 import { ShogiPieceNormal } from "../../value-object/Piece/Piece.js";
 

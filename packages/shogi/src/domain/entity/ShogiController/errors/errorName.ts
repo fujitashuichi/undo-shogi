@@ -1,4 +1,4 @@
-import { valueObjectErrorNameSchema } from "#domain/value-object/errors/entityErrorNameSchema.js";
+import { valueObjectErrorNameSchema } from "#/domain/value-object/errors/entityErrorNameSchema.js";
 import { z } from "zod";
 
 

@@ -1,10 +1,10 @@
-import { boardConfig } from "#config/boardConfig.js";
+import { boardConfig } from "#/config/boardConfig.js";
 import { violateDoublePawn } from "./violateDoublePawn.js";
 import type { Board } from "../../../Board.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import type { ShogiPieceNormal } from "../../../../Piece/Piece.js";
 import { MovementError } from "../../../../errors/movementErrors.js";
-import { isInsideRange } from "#tools/math/isInsideRange.js";
+import { isInsideRange } from "#/tools/math/isInsideRange.js";
 
 
 const boardSize = boardConfig.boardSize;

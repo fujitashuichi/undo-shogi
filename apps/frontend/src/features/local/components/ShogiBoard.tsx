@@ -1,7 +1,6 @@
 import { ShogiController } from '@packages/shogi';
 import { PlayerCtx } from '../contexts/player/playerContext';
 
-
 export function ShogiBoard({
   board, player
 }: Readonly<{

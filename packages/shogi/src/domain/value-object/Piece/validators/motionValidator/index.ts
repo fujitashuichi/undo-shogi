@@ -1,5 +1,5 @@
 import type { Board } from "../../../Board/Board.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import { assertForcedPromotion } from "./assertForcedPromotion.js";
 import { violatesLeapRestriction } from "./violateLeapRestriction.js";
 import { assertMotionVector } from "./assertMotionVector.js";

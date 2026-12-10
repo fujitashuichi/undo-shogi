@@ -1,8 +1,8 @@
-import { boardConfig } from "#config/boardConfig.js";
+import { boardConfig } from "#/config/boardConfig.js";
 import type { Board } from "../../../Board/Board.js";
 import { MovementError } from "../../../errors/movementErrors.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import { isInsideRange } from "#tools/math/isInsideRange.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import { isInsideRange } from "#/tools/math/isInsideRange.js";
 import { logger } from "@packages/tools";
 
 

@@ -1,8 +1,8 @@
-import { MovementError } from "#domain/value-object/errors/movementErrors.js";
-import { PieceError } from "#domain/value-object/errors/pieceError.js";
-import type { Board } from "#domain/value-object/Board/Board.js";
-import { isInBoard } from "#domain/value-object/lib/positions/isInArea/isInBoard.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import { MovementError } from "#/domain/value-object/errors/movementErrors.js";
+import { PieceError } from "#/domain/value-object/errors/pieceError.js";
+import type { Board } from "#/domain/value-object/Board/Board.js";
+import { isInBoard } from "#/domain/value-object/lib/positions/isInArea/isInBoard.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 export const assertMotionVector = (board: Board, current: Position, next: Position): void => {
   const piece = board.squares[current.y]![current.x];

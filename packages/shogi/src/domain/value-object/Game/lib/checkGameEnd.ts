@@ -1,4 +1,4 @@
-import type { GameEndStatus } from "#schemas/structural/gameEndStatus.js";
+import type { GameEndStatus } from "#/schemas/structural/gameEndStatus.js";
 import type { GameState } from "../../GameState/GameState.js";
 import { hashGameStates } from "./kif/kif-commands/hashGameStates.js";
 import { checkRepetition } from "./kif/kif-commands/validators/checkRepetition.js";

@@ -1,4 +1,4 @@
-import type { Position, Side } from "#index.js";
+import type { Position, Side } from "#/index.js";
 import type { Board } from "../Board/Board.js";
 import type { ShogiPiece } from "../Piece/Piece.js";
 

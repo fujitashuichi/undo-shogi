@@ -3,8 +3,8 @@ import { expect, it } from "vitest";
 import { Board } from "../../../../value-object/Board/Board.js";
 import { pinnedRookSquares } from "../../../../value-object/lib/__mock__/pinnedRookSquare.js";
 import { legalMovePositions } from "../legalMovePositions/legalMovePositions.js";
-import { vitest_checkArray } from "#tools/vitest/checkArray.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import { vitest_checkArray } from "#/tools/vitest/checkArray.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 
 describe("generateLegalMoves", () => {

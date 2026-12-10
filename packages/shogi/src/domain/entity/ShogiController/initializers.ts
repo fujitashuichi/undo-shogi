@@ -1,9 +1,9 @@
 import { type Prettify } from "@packages/tools";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { ShogiController } from "./ShogiController.js";
-import { handicapSchema, type Handicap } from "#schemas/primitive/handicap.js";
+import { handicapSchema, type Handicap } from "#/schemas/primitive/handicap.js";
 import { Timer } from "../Timer/Timer.js";
-import { Game } from "#domain/value-object/Game/Game.js";
+import { Game } from "#/domain/value-object/Game/Game.js";
 
 
 // initメソッドは先手開始が必須であるため、

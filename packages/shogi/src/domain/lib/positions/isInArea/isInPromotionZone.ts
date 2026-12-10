@@ -1,7 +1,7 @@
-import type { Side } from "#schemas/primitive/players.js";
+import type { Side } from "#/schemas/primitive/players.js";
 import { isInsideRange } from "../../../../tools/math/isInsideRange.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import { boardConfig } from "#config/boardConfig.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import { boardConfig } from "#/config/boardConfig.js";
 
 
 const boardSize = boardConfig.boardSize;

@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { Board } from "../../../../Board.js";
 import { ShogiPieceNormal } from "../../../../../Piece/Piece.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import { RulesError } from "#domain/value-object/errors/rulesError.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import { RulesError } from "#/domain/value-object/errors/rulesError.js";
 
 describe("将棋のルール", () => {
   it("2歩を禁止する", () => {

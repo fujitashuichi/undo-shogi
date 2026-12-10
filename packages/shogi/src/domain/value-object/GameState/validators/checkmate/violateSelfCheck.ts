@@ -1,4 +1,4 @@
-import type { Side } from "#index.js";
+import type { Side } from "#/index.js";
 import type { Board } from "../../../../value-object/Board/Board.js";
 import { MovementError } from "../../../errors/movementErrors.js";
 import { isChecked } from "./isChecked.js";

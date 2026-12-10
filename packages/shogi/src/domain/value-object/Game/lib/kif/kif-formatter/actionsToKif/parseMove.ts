@@ -1,9 +1,9 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import type { MoveAction } from "../../types/types.js";
 import { codeToKifPieceMap } from "../lib/codeToKifPieceMap.js";
 import { convertPosition } from "../lib/convertPosition.js";
-import { promotablePieceKindSchema, promotedPieceKindSchema } from "#schemas/primitive/piece.js";
-import type { Side } from "#schemas/primitive/players.js";
+import { promotablePieceKindSchema, promotedPieceKindSchema } from "#/schemas/primitive/piece.js";
+import type { Side } from "#/schemas/primitive/players.js";
 import { isInPromotionZone } from "../../../../../lib/positions/isInArea/isInPromotionZone.js";
 
 export const parseMove = (move: MoveAction, kifLines: string[], step: number, toPosition: Position, toStr: string) => {

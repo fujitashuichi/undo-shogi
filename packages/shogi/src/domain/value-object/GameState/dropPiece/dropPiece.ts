@@ -1,4 +1,4 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import { MovementError } from "../../errors/movementErrors.js";
 import type { ShogiPieceNormal } from "../../../value-object/Piece/Piece.js";
 import { GameState } from "../GameState.js";

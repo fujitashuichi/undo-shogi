@@ -1,10 +1,10 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import type { Board } from "../../../../value-object/Board/Board.js";
 import { MovementError } from "../../../errors/movementErrors.js";
 import { positionsUnderAttack } from "../../../lib/positions/positionsUnderAttack/positionsUnderAttack.js";
 import { searchPiecesBySide } from "../../../../value-object/lib/searchPiecesBySide.js";
 import { isChecked } from "../../validators/checkmate/isChecked.js";
-import type { Side } from "#schemas/primitive/players.js";
+import type { Side } from "#/schemas/primitive/players.js";
 
 const byPiece = (board: Board, piecePos: Position) => {
   let legalPosList: Position[] = [];

@@ -2,7 +2,7 @@ import type { Board } from "../../../Board/Board.js";
 import { MovementError } from "../../../errors/movementErrors.js";
 import { PieceError } from "../../../errors/pieceError.js";
 import { isInBoard } from "../../../lib/positions/isInArea/isInBoard.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 const checkVector = (board: Board, current: Position, next: Position, dx: number, dy: number, infinity: boolean) => {
   let x = current.x + dx;

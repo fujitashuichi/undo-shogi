@@ -1,9 +1,9 @@
 import type { Board } from "../../../Board.js";
-import { boardConfig } from "#config/boardConfig.js";
+import { boardConfig } from "#/config/boardConfig.js";
 import type { ShogiPiece } from "../../../../Piece/Piece.js";
 import { RulesError } from "../../../../errors/rulesError.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import type { Side } from "#schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import type { Side } from "#/schemas/primitive/players.js";
 
 
 const boardSize = boardConfig.boardSize;

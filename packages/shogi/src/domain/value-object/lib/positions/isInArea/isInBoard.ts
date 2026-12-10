@@ -1,4 +1,4 @@
-import { boardConfig } from "#config/boardConfig.js";
+import { boardConfig } from "#/config/boardConfig.js";
 
 
 const boardSize = boardConfig.boardSize;

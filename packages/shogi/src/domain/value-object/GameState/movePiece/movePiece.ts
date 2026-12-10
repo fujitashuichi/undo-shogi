@@ -1,4 +1,4 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import { MovementError } from "../../errors/movementErrors.js";
 import { GameState } from "../GameState.js";
 import { isChecked } from "../validators/checkmate/isChecked.js";

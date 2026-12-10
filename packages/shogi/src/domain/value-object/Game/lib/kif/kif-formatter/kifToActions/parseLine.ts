@@ -1,7 +1,7 @@
-import type { Position } from "#schemas/primitive/algebraic.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 import type { KifPosition, MoveAction } from "../../types/types.js";
 import { kifPieceMap } from "../lib/kifPieceMap.js";
-import { normalPieceKindSchema } from "#schemas/primitive/piece.js";
+import { normalPieceKindSchema } from "#/schemas/primitive/piece.js";
 import { KifError } from "../../../../../errors/kifError.js";
 import { convertPosition } from "../lib/convertPosition.js";
 import { stringToNum } from "../lib/stringToNum.js";

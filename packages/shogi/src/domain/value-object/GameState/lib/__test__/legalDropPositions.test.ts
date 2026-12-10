@@ -5,9 +5,9 @@ import { checkedSquares } from "../../validators/__mock__/checkedSquare.js";
 import { longRangeCheckedSquares_Rook } from "../__mock__/longRangeCheckSquares_Rook.js";
 import { longRangeCheckedSquares_Bishop } from "../__mock__/longRangeCheckSquares_Bishop.js";
 import { dropPawnMateTrapSquares } from "../__mock__/dropPawnMateTrapSquares.js";
-import { vitest_checkArray } from "#tools/vitest/checkArray.js";
-import { Hands } from "#domain/value-object/Hands/Hands.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
+import { vitest_checkArray } from "#/tools/vitest/checkArray.js";
+import { Hands } from "#/domain/value-object/Hands/Hands.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
 
 
 describe("legalDropPositions", () => {

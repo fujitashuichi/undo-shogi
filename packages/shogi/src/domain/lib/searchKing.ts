@@ -1,7 +1,7 @@
-import type { Side } from "#schemas/primitive/players.js";
-import type { Position } from "#schemas/primitive/algebraic.js";
-import { boardConfig } from "#config/boardConfig.js";
-import type { Board } from "#domain/value-object/Board/Board.js";
+import type { Side } from "#/schemas/primitive/players.js";
+import type { Position } from "#/schemas/primitive/algebraic.js";
+import { boardConfig } from "#/config/boardConfig.js";
+import type { Board } from "#/domain/value-object/Board/Board.js";
 
 
 const boardSize = boardConfig.boardSize;
