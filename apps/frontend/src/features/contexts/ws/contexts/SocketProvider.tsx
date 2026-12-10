@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useMemo, useRef } from "react";
 import { socketCtx } from "./socketCtx";
 import { useShogi } from "../../shogiCtx";
-import { setupWsEvents } from "@/features/online/ws/wsEvents";
+import { setupWsEvents } from "../../../ws/wsEvents";
 
 
 const BE_URL = "ws://localhost:3000";

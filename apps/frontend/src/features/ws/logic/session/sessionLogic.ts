@@ -1,4 +1,4 @@
-import { ShogiCtx } from "@/features/online/contexts/shogiCtx";
+import { ShogiCtx } from "../../../contexts/shogiCtx";
 import { ServerSessionMessage } from "@packages/ws-messages";
 
 export const sessionLogic = (
