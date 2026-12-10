@@ -41,9 +41,6 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
 
-    "paths": {
-      "@/*": ["./src/*"]
-    },
     "composite": true,
   },
   "include": ["./**/*"],
