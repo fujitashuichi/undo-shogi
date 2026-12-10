@@ -1,6 +1,6 @@
-import type { PieceMotion, PieceVectors } from "../types.js";
+import type { ShogiPiece } from "../../../Piece/Piece.js";
 
-const vectors: PieceVectors = [
+const vectors: ShogiPiece["motion"]["vectors"] = [
   {
     dx: 0,
     dy: 1,
@@ -24,6 +24,6 @@ const vectors: PieceVectors = [
 ];
 
 
-export const rookMotion: PieceMotion = {
+export const rookMotion: ShogiPiece["motion"] = {
   vectors
 }

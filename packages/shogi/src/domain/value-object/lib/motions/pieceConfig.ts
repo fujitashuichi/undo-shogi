@@ -1,12 +1,13 @@
 import type { Side } from "#/schemas/primitive/players.js";
 import type { ShogiPiece } from "#/domain/value-object/Piece/Piece.js";
-import { motionMap } from "./motions/motionMap.js";
-import type { PieceConfig } from "./config.js";
+import { motionMap } from "./motionMap.js";
+import type { PieceConfig } from "../../../../config/config.js";
+import type { PieceVectors } from "./types.js";
 
 
 const adjustVectors = (side: Side, kind: ShogiPiece["kind"]) => {
   const direction = side === "Sente" ? -1 : 1;
-  const vectors = motionMap[kind].vectors;
+  const vectors: PieceVectors = motionMap[kind].vectors;
 
   return vectors.map(vector => {
     return {

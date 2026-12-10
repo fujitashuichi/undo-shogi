@@ -1,4 +1,4 @@
-import type { PieceVectors } from "./motions/types.ts";
+import type { PieceVectors } from "../domain/value-object/Piece/motions/types.ts";
 
 interface BoardConfig {
   boardSize: number;

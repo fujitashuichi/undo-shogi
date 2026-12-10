@@ -1,7 +1,7 @@
 import type { PieceKind } from "#/schemas/primitive/piece.js";
+import type { ShogiPiece } from "../../Piece/Piece.js";
 import { bishopMotion, goldMotion, kingMotion, knightMotion, lanceMotion, pawnMotion, rookMotion, silverMotion } from "./normal/index.js";
 import { p_BishopMotion, p_KnightMotion, p_LanceMotion, p_PawnMotion, p_RookMotion, p_SilverMotion } from "./promoted/index.js";
-import type { ShogiPiece } from "../Piece.js";
 
 
 export const motionMap: Record<PieceKind, ShogiPiece["motion"]> = {

@@ -1,4 +1,4 @@
-import type { ShogiPiece } from "../../Piece.js";
+import type { ShogiPiece } from "../../../Piece/Piece.js";
 
 const vectors: ShogiPiece["motion"]["vectors"] = [
   {

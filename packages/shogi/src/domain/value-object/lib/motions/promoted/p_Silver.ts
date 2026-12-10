@@ -1,4 +1,4 @@
-import type { ShogiPiece } from "../../Piece.js";
+import type { ShogiPiece } from "../../../Piece/Piece.js";
 
 const vectors: ShogiPiece["motion"]["vectors"] = [
   {
@@ -34,6 +34,6 @@ const vectors: ShogiPiece["motion"]["vectors"] = [
 ];
 
 
-export const p_LanceMotion: ShogiPiece["motion"] = {
+export const p_SilverMotion: ShogiPiece["motion"] = {
   vectors
 }

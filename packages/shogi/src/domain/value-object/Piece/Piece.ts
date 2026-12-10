@@ -5,8 +5,8 @@ import { promotedKindToNormal } from "./promotedToNormal.js";
 import { logger } from "@packages/tools";
 import type { Side } from "#/schemas/primitive/players.js";
 import { normalPieceKindSchema, promotablePieceKindSchema, promotedPieceKindSchema, type NormalPieceKind, type PieceKind } from "#/schemas/primitive/piece.js";
-import { pieceConfig } from "#/config/pieceConfig.js";
 import type { PieceConfig } from "#/config/config.js";
+import { pieceConfig } from "../lib/motions/pieceConfig.js";
 
 
 export class ShogiPiece {

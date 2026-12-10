@@ -1,5 +1,4 @@
-import type { ShogiPiece } from "../../Piece.js";
-
+import type { ShogiPiece } from "../../../Piece/Piece.js";
 
 const vectors: ShogiPiece["motion"]["vectors"] = [
   {
@@ -18,17 +17,7 @@ const vectors: ShogiPiece["motion"]["vectors"] = [
     infinity: false
   },
   {
-    dx: 1,
-    dy: -1,
-    infinity: false
-  },
-  {
     dx: 0,
-    dy: -1,
-    infinity: false
-  },
-  {
-    dx: -1,
     dy: -1,
     infinity: false
   },
@@ -45,6 +34,6 @@ const vectors: ShogiPiece["motion"]["vectors"] = [
 ];
 
 
-export const kingMotion: ShogiPiece["motion"] = {
+export const goldMotion: ShogiPiece["motion"] = {
   vectors
 }
