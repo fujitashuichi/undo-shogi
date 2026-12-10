@@ -1,7 +1,7 @@
 import type { NormalPieceKind } from "@/schemas/primitive/piece.js";
 import type { Position } from "@/schemas/primitive/algebraic.js";
-import type { Game } from "../entities/Game/Game.js";
-import type { Timer } from "../entities/Timer/Timer.js";
+import type { Game } from "../entity/Game/Game.js";
+import type { Timer } from "../entity/Timer/Timer.js";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { initializers } from "./initializers.js";
 import type { ShogiStatus } from "@/schemas/structural/shogiController.js";

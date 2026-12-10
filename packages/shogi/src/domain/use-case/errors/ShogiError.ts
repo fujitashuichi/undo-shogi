@@ -1,10 +1,10 @@
-import { GameError } from "../../entities/errors/gameError.js";
-import { KifError } from "../../entities/errors/kifError.js";
-import { LogicError } from "../../entities/errors/logicError.js";
-import { MovementError } from "../../entities/errors/movementErrors.js";
-import { PieceError } from "../../entities/errors/pieceError.js";
-import { RulesError } from "../../entities/errors/rulesError.js";
-import { TimerError } from "../../entities/errors/timerError.js";
+import { GameError } from "../../entity/errors/gameError.js";
+import { KifError } from "../../entity/errors/kifError.js";
+import { LogicError } from "../../entity/errors/logicError.js";
+import { MovementError } from "../../entity/errors/movementErrors.js";
+import { PieceError } from "../../entity/errors/pieceError.js";
+import { RulesError } from "../../entity/errors/rulesError.js";
+import { TimerError } from "../../entity/errors/timerError.js";
 import { nameMessageMap } from "./errorMessages.js";
 import type { ShogiErrorName } from "./errorName.js";
 

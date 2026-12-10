@@ -1,4 +1,4 @@
-import { entityErrorNameSchema } from "@/domain/entities/errors/entityErrorNameSchema.js";
+import { entityErrorNameSchema } from "../../entity/errors/entityErrorNameSchema.js";
 import { z } from "zod";
 
 

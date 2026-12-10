@@ -1,7 +1,7 @@
 import { type Prettify } from "@packages/tools";
 
-import { Game } from "../entities/Game/Game.js";
-import { Timer } from "../entities/Timer/Timer.js";
+import { Game } from "../entity/Game/Game.js";
+import { Timer } from "../entity/Timer/Timer.js";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { ShogiController } from "./ShogiController.js";
 import { handicapSchema, type Handicap } from "@/schemas/primitive/handicap.js";

@@ -14,7 +14,7 @@ export { shogiStatusSchema, type ShogiStatus } from "./schemas/structural/shogiC
 
 
 // UI側で使用できる時計設定を制限する
-import { Timer } from "./domain/entities/Timer/Timer.js";
+import { Timer } from "./domain/entity/Timer/Timer.js";
 
 type Options = ConstructorParameters<typeof Timer>[0];
 export type ShogiTimerOptions = Pick<Options, "remainingSeconds" | "onTick" | "onTimeUp">

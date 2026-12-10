@@ -1,5 +1,5 @@
 import { expect } from "vitest";
-import type { Board } from "../../domain/entities/Board/Board.js";
+import type { Board } from "../../domain/entity/Board/Board.js";
 
 export const vitest_checkSquares = {
   sameSquares: (squares_1: Board["squares"], squares_2: Board["squares"]) => squares_1.every((row_1, idx) => {
