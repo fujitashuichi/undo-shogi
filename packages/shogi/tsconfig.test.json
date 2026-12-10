@@ -5,7 +5,7 @@
   },
   "include": [
     "./**/*",
-    "**/__test__/**", "**/__mock__/**"
+    "__test__", "__mock__"
   ],
   "exclude": [
     "node_modules", "dist"

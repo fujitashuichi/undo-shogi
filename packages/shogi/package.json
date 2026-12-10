@@ -5,6 +5,11 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "imports": {
+    "#/*": [
+      "./src/*"
+    ]
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -13,7 +18,7 @@
     }
   },
   "scripts": {
-    "build": "npx tsc && npx tsc-alias",
+    "build": "tsc --emitDeclarationOnly && esbuild src/index.ts --bundle --minify --sourcemap --format=esm --outfile=dist/index.js",
     "typecheck": "npx tsc --noemit",
     "test": "npx vitest"
   },
@@ -26,5 +31,8 @@
     "@types/node": "^25.9.4",
     "typescript": "^6.0.3",
     "zod": "catalog:"
+  },
+  "devDependencies": {
+    "esbuild": "catalog:"
   }
 }
