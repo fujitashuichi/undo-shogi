@@ -4,9 +4,9 @@ import type { Position } from "#/schemas/primitive/algebraic.js";
 import type { Board } from "../../../Board/Board.js";
 import { searchPiecesBySide } from "../../searchPiecesBySide.js";
 import { isInBoard } from "../isInArea/isInBoard.js";
-import { byPiece_Infinity } from "./byPiece_Infinity.js";
 import type { Side } from "#/schemas/primitive/players.js";
 import type { PieceVectors } from "../../motions/types.js";
+import { collectInfinityVector } from "./collectInfinityVector.js";
 
 
 const byPiece = (board: Board, piecePos: Position): Position[] => {
@@ -26,22 +26,19 @@ const byPiece = (board: Board, piecePos: Position): Position[] => {
 
 
     if (vector.infinity) {
-      byPiece_Infinity(board, piece, x, y, dx, dy, positionsUnderAttack);
+      positionsUnderAttack.push(
+        ...collectInfinityVector(board, piece, x, y, dx, dy)
+      );
     } else {
-      if (isInBoard(x, y)) {
-        const square = board.squares[y]![x];
+      if (!isInBoard(x, y)) return;
 
-        if (
-          square &&
-          square.side !== piece.side
-        ) {
-          positionsUnderAttack.push({ x, y });
-        };
+      const targetPiece = board.squares[y]![x];
 
-        if (!square) {
-          positionsUnderAttack.push({ x, y });
-        }
-      };
+      if (targetPiece?.side === piece.side) {
+        return;
+      }
+
+      positionsUnderAttack.push({ x, y });
     };
   });
 
