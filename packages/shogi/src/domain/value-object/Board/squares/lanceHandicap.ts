@@ -17,7 +17,7 @@ const row_8 = [undefined, new ShogiPiece("Sente", "Bishop"), ...new Array(5).fil
 const row_9 = majorPieces.map((type, idx) => idx === 0 ? undefined : new ShogiPiece("Sente", type)) as Row;
 
 
-export const kyoOchiSquares: Board["squares"] = [
+export const lanceHandicapSquares: Board["squares"] = [
   row_1,
   row_2,
   row_3,

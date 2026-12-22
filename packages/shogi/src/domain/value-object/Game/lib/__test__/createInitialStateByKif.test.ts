@@ -1,9 +1,9 @@
 import { describe, it } from "vitest";
 import { createInitialStateByKif } from "../kif/createInitialStateByKif.js";
 import { vitest_checkSquares } from "#/tools/vitest/checkSquares.js";
-import { hirateSquares } from "#/domain/value-object/Board/squares/hirateSquares.js";
-import { kakuOchiSquares } from "#/domain/value-object/Board/squares/kakuOchiSquares.js";
-import { tenOchiSquares } from "#/domain/value-object/Board/squares/tenOchiSquares.js";
+import { hirateSquares } from "#/domain/value-object/Board/squares/hirate.js";
+import { bishopHandicapSquares } from "#/domain/value-object/Board/squares/bishopHandicap.js";
+import { tenPieceHandicapSquares } from "#/domain/value-object/Board/squares/tenPieceHandicap.js";
 
 
 
@@ -76,7 +76,7 @@ describe("createInitialStateByKif", () => {
 
       vitest_checkSquares.sameSquares(
         initialState.board.squares,
-        tenOchiSquares
+        tenPieceHandicapSquares
       );
     });
 
@@ -100,7 +100,7 @@ describe("createInitialStateByKif", () => {
 
       vitest_checkSquares.sameSquares(
         initialState.board.squares,
-        kakuOchiSquares
+        bishopHandicapSquares
       );
     });
   });

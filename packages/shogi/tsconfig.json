@@ -18,6 +18,8 @@
     // Other Outputs
     "sourceMap": true,
     "declaration": true,
+    "emitDeclarationOnly": true,
+    "declarationDir": "./dist",
     "declarationMap": true,
 
     // Stricter Typechecking Options

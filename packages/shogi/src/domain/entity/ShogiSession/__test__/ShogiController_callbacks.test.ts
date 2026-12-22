@@ -14,7 +14,7 @@ describe("ShogiSession: callback関数の動作テスト", () => {
   it("onTickは、カウントダウンの度に実行される", () => {
     const onTickMock = vi.fn();
 
-    const session = ShogiSession.init.kyoOchi({
+    const session = ShogiSession.init.lanceHandicap({
       remainingSeconds: {
         Sente: 15 * 60,
         Gote: 30 * 60
@@ -34,7 +34,7 @@ describe("ShogiSession: callback関数の動作テスト", () => {
   it("onTimeUpは、時間切れの際に実行される", () => {
     const onTickMock = vi.fn();
 
-    const session = ShogiSession.init.kyoOchi({
+    const session = ShogiSession.init.lanceHandicap({
       remainingSeconds: {
         Sente: 3,
         Gote: 3

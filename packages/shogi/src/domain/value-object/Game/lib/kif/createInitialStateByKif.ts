@@ -3,14 +3,14 @@ import { getKifHeader } from "./getKifHeader.js";
 
 
 const handicapMap: Record<string, () => GameState> = {
-  飛車落ち() { return GameState.init.hishaOchi() },
-  角落ち() { return GameState.init.kakuOchi() },
-  香落ち() { return GameState.init.kyoOchi() },
-  二枚落ち() { return GameState.init.two() },
-  四枚落ち() { return GameState.init.four() },
-  六枚落ち() { return GameState.init.six() },
-  八枚落ち() { return GameState.init.eight() },
-  十枚落ち() { return GameState.init.ten() }
+  飛車落ち() { return GameState.init.rookHandicap() },
+  角落ち() { return GameState.init.bishopHandicap() },
+  香落ち() { return GameState.init.lanceHandicap() },
+  二枚落ち() { return GameState.init.twoPieceHandicap() },
+  四枚落ち() { return GameState.init.fourPieceHandicap() },
+  六枚落ち() { return GameState.init.sixPieceHandicap() },
+  八枚落ち() { return GameState.init.eightPieceHandicap() },
+  十枚落ち() { return GameState.init.tenPieceHandicap() }
 }
 
 

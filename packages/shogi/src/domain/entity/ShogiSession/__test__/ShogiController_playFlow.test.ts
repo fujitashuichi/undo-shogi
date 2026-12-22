@@ -85,7 +85,7 @@ describe('ShogiSession 統合テスト（自然な操作フロー）', () => {
   });
 
   it("初手はundoできない", () => {
-    const session = ShogiSession.init.kakuOchi({
+    const session = ShogiSession.init.bishopHandicap({
       remainingSeconds: {
         Sente: 10 * 60,
         Gote: 30 * 60
