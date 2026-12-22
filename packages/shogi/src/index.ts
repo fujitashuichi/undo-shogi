@@ -6,11 +6,11 @@ export { normalPieceKindSchema, pieceKindSchema, promotablePieceKindSchema, prom
 export type { NormalPieceKind, PieceKind, PromotablePieceKind, PromotedPieceKind } from "./schemas/primitive/piece.js";
 
 
-export { ShogiController } from "./domain/entity/ShogiController/ShogiController.js";
-export { ShogiError } from "./domain/entity/ShogiController/errors/ShogiError.js";
-export { shogiErrorNameSchema } from "./domain/entity/ShogiController/errors/errorName.js";
+export { ShogiSession } from "./domain/entity/ShogiSession/ShogiSession.js";
+export { ShogiError } from "./domain/entity/ShogiSession/errors/ShogiError.js";
+export { shogiErrorNameSchema } from "./domain/entity/ShogiSession/errors/errorName.js";
 
-export { shogiStatusSchema, type ShogiStatus } from "./schemas/structural/shogiController.js"
+export { shogiStatusSchema, type ShogiStatus } from "./schemas/structural/shogiSession.js"
 
 
 // UI側で使用できる時計設定を制限する

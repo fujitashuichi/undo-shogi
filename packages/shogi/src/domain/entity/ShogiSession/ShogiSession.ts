@@ -2,12 +2,12 @@ import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
 import type { Position } from "#/schemas/primitive/algebraic.js";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { initializers } from "./initializers.js";
-import type { ShogiStatus } from "#/schemas/structural/shogiController.js";
+import type { ShogiStatus } from "#/schemas/structural/shogiSession.js";
 import type { Game } from "#/domain/value-object/Game/Game.js";
 import type { Timer } from "../Timer/Timer.js";
 
 
-export class ShogiController {
+export class ShogiSession {
   private _game: Game;
   private readonly _timer: Timer;
 

@@ -1,4 +1,4 @@
-import { ShogiError, ShogiController, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type Position, type ShogiStatus } from "@packages/shogi";
+import { ShogiError, ShogiSession, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type Position, type ShogiStatus } from "@packages/shogi";
 
 
 type Props = {
@@ -19,37 +19,37 @@ export type ShogiResult =
 
 
 export class ShogiRoom {
-  private readonly _controller: ShogiController;
+  private readonly _session: ShogiSession;
 
 
   constructor({
     handicap,
     timerOptions
   }: Props) {
-    this._controller = ShogiController.init[handicap](timerOptions);
+    this._session = ShogiSession.init[handicap](timerOptions);
   }
 
 
   public get currentSide() {
-    return this._controller.status.currentSide;
+    return this._session.status.currentSide;
   }
 
   public get status() {
-    return this._controller.status;
+    return this._session.status;
   }
 
 
   public readonly startGame = (): ShogiResult => {
     return this.handlePlay(
       `Start match.`,
-      () => this._controller.start()
+      () => this._session.start()
     );
   }
 
   public readonly stopGame = (): ShogiResult => {
     return this.handlePlay(
       `Stop match.`,
-      () => this._controller.stop()
+      () => this._session.stop()
     );
   }
 
@@ -59,7 +59,7 @@ export class ShogiRoom {
   ): ShogiResult => {
     return this.handlePlay(
       `${this.currentSide} moved Piece.`,
-      () => this._controller.movePiece(currentPos, nextPos, promote)
+      () => this._session.movePiece(currentPos, nextPos, promote)
     )
   }
 
@@ -68,14 +68,14 @@ export class ShogiRoom {
   ): ShogiResult => {
     return this.handlePlay(
       `${this.currentSide} dropped Piece.`,
-      () => this._controller.dropPiece(position, piece)
+      () => this._session.dropPiece(position, piece)
     )
   }
 
   public readonly undo = (): ShogiResult => {
     return this.handlePlay(
       `Undo ${this.currentSide}'s play.`,
-      () => this._controller.undo()
+      () => this._session.undo()
     )
   }
 
@@ -89,7 +89,7 @@ export class ShogiRoom {
 
       return {
         success: true,
-        status: structuredClone(this._controller.status),
+        status: structuredClone(this._session.status),
         message
       };
     } catch (err) {

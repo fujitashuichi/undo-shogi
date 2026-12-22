@@ -1,8 +1,8 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ShogiController } from "../ShogiController.js";
+import { ShogiSession } from "../ShogiSession.js";
 
 
-describe("ShogiController: callback関数の動作テスト", () => {
+describe("ShogiSession: callback関数の動作テスト", () => {
   beforeEach(() => {
     vi.useFakeTimers();
   })
@@ -14,7 +14,7 @@ describe("ShogiController: callback関数の動作テスト", () => {
   it("onTickは、カウントダウンの度に実行される", () => {
     const onTickMock = vi.fn();
 
-    const controller = ShogiController.init.kyoOchi({
+    const session = ShogiSession.init.kyoOchi({
       remainingSeconds: {
         Sente: 15 * 60,
         Gote: 30 * 60
@@ -24,7 +24,7 @@ describe("ShogiController: callback関数の動作テスト", () => {
       }
     });
 
-    controller.start();
+    session.start();
     vi.advanceTimersByTime(2000);
 
     expect(onTickMock).toHaveBeenCalledTimes(2);
@@ -34,7 +34,7 @@ describe("ShogiController: callback関数の動作テスト", () => {
   it("onTimeUpは、時間切れの際に実行される", () => {
     const onTickMock = vi.fn();
 
-    const controller = ShogiController.init.kyoOchi({
+    const session = ShogiSession.init.kyoOchi({
       remainingSeconds: {
         Sente: 3,
         Gote: 3
@@ -44,7 +44,7 @@ describe("ShogiController: callback関数の動作テスト", () => {
       }
     });
 
-    controller.start();
+    session.start();
     vi.advanceTimersByTime(3000);
 
     expect(onTickMock).toHaveBeenCalledTimes(1);

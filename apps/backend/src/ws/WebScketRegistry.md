@@ -44,6 +44,6 @@ end
 flowchart TD
 
 subgraph ShogiRoom
-  controller["_controller: ShogiController"]
+  session["_session: ShogiSession"]
 end
 ```

@@ -1,6 +1,6 @@
 import { type Prettify } from "@packages/tools";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
-import { ShogiController } from "./ShogiController.js";
+import { ShogiSession } from "./ShogiSession.js";
 import { handicapSchema, type Handicap } from "#/schemas/primitive/handicap.js";
 import { Timer } from "../Timer/Timer.js";
 import { Game } from "#/domain/value-object/Game/Game.js";
@@ -18,10 +18,10 @@ type TimerOptions = Prettify<
 
 type Methods = Record<
   "hirate" | Handicap,
-  (timerOptions: TimerOptions) => ShogiController
+  (timerOptions: TimerOptions) => ShogiSession
 > & Record<
   "byKif",
-  (timerOptions: TimerOptions, kif: string) => ShogiController
+  (timerOptions: TimerOptions, kif: string) => ShogiSession
 >;
 
 type HandicapMethods = Pick<Methods, Handicap>;
@@ -33,7 +33,7 @@ const handicapInitializers: HandicapMethods =
       timerOptions: TimerOptions
     ) => {
       return shogiErrorHandler(() => {
-        return new ShogiController(
+        return new ShogiSession(
           Game.init[handicap](),
           new Timer(timerOptions)
         )
@@ -50,7 +50,7 @@ export const initializers: Methods = {
     timerOptions
   ) => {
     return shogiErrorHandler(() => {
-      return new ShogiController(
+      return new ShogiSession(
         Game.init.hirate(),
         new Timer(timerOptions)
       )
@@ -61,7 +61,7 @@ export const initializers: Methods = {
 
   byKif: (timerOptions, kif) => {
     return shogiErrorHandler(() => {
-      return new ShogiController(
+      return new ShogiSession(
         Game.init.byKif(kif),
         new Timer(timerOptions)
       )

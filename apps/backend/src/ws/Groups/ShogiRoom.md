@@ -13,7 +13,7 @@ flowchart TD
 
       WebSocket["ws"]
 
-      subgraph ShogiController
+      subgraph ShogiSession
         init
       end
 
