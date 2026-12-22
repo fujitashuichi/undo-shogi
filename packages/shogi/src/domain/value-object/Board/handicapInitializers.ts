@@ -1,44 +1,44 @@
 import type { Handicap } from "#/schemas/primitive/handicap.js";
 import { Board } from "./Board.js";
-import { eightOchiSquares } from "./squares/eightOchiSquares.js";
-import { fourOchiSquares } from "./squares/fourOchiSquares.js";
-import { hishaOchiSquares } from "./squares/hishaOchiSquares.js";
-import { kakuOchiSquares } from "./squares/kakuOchiSquares.js";
-import { kyoOchiSquares } from "./squares/kyoOchiSquares.js";
-import { sixOchiSquares } from "./squares/sixOchiSquares.js";
-import { tenOchiSquares } from "./squares/tenOchiSquares.js";
-import { twoOchiSquares } from "./squares/twoOchiSquares.js";
+import { eightPieceHandicapSquares } from "./squares/eightPieceHandicap.js";
+import { fourPieceHandicapSquares } from "./squares/fourPieceHandicap.js";
+import { rookHandicapSquares } from "./squares/rookHandicap.js";
+import { bishopHandicapSquares } from "./squares/bishopHandicap.js";
+import { lanceHandicapSquares } from "./squares/lanceHandicap.js";
+import { sixPieceHandicapSquares } from "./squares/sixPieceHandicap.js";
+import { tenPieceHandicapSquares } from "./squares/tenPieceHandicap.js";
+import { twoPieceHandicapSquares } from "./squares/twoPieceHandicap.js";
 
 export const handicapInitializers: Record<Handicap, () => Board> = {
-  hishaOchi: () => {
-    return new Board(hishaOchiSquares)
+  rookHandicap: () => {
+    return new Board(rookHandicapSquares)
   },
 
-  kakuOchi: () => {
-    return new Board(kakuOchiSquares)
+  bishopHandicap: () => {
+    return new Board(bishopHandicapSquares)
   },
 
-  kyoOchi: () => {
-    return new Board(kyoOchiSquares)
+  lanceHandicap: () => {
+    return new Board(lanceHandicapSquares)
   },
 
-  two: () => {
-    return new Board(twoOchiSquares)
+  twoPieceHandicap: () => {
+    return new Board(twoPieceHandicapSquares)
   },
 
-  four: () => {
-    return new Board(fourOchiSquares)
+  fourPieceHandicap: () => {
+    return new Board(fourPieceHandicapSquares)
   },
 
-  six: () => {
-    return new Board(sixOchiSquares)
+  sixPieceHandicap: () => {
+    return new Board(sixPieceHandicapSquares)
   },
 
-  eight: () => {
-    return new Board(eightOchiSquares)
+  eightPieceHandicap: () => {
+    return new Board(eightPieceHandicapSquares)
   },
 
-  ten: () => {
-    return new Board(tenOchiSquares)
+  tenPieceHandicap: () => {
+    return new Board(tenPieceHandicapSquares)
   }
 }

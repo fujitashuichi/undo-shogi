@@ -13,10 +13,10 @@ const row_2 = [undefined, new ShogiPiece("Gote", "Rook"), ...new Array(5).fill(u
 const row_3 = new Array(9).fill(null).map(() => new ShogiPiece("Gote", "Pawn")) as Row;
 const row_empty = new Array(9).fill(undefined) as Row;
 const row_7 = new Array(9).fill(null).map(() => new ShogiPiece("Sente", "Pawn")) as Row;
-const row_9 = majorPieces.map((type, idx) => [0, 1, 2, 6, 7, 8].includes(idx) ? undefined : new ShogiPiece("Sente", type)) as Row;
+const row_9 = majorPieces.map((type, idx) => [0, 8].includes(idx) ? undefined : new ShogiPiece("Sente", type)) as Row;
 
 
-export const eightOchiSquares: Board["squares"] = [
+export const fourPieceHandicapSquares: Board["squares"] = [
   row_1,
   row_2,
   row_3,

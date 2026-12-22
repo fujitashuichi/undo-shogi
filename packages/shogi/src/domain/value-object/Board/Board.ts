@@ -1,5 +1,5 @@
 import type { ShogiPiece, ShogiPieceNormal } from "../Piece/Piece.js";
-import { hirateSquares } from "./squares/hirateSquares.js";
+import { hirateSquares } from "./squares/hirate.js";
 import { board_dropPiece } from "./lib/dropPiece/dropPiece.js";
 import { board_movePiece } from "./lib/movePiece/movePiece.js";
 import { handicapInitializers } from "./handicapInitializers.js";

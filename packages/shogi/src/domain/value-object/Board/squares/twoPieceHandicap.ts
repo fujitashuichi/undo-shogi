@@ -16,7 +16,7 @@ const row_7 = new Array(9).fill(null).map(() => new ShogiPiece("Sente", "Pawn"))
 const row_9 = majorPieces.map(type => new ShogiPiece("Sente", type)) as Row;
 
 
-export const twoOchiSquares: Board["squares"] = [
+export const twoPieceHandicapSquares: Board["squares"] = [
   row_1,
   row_2,
   row_3,
