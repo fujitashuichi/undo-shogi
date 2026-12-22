@@ -57,10 +57,10 @@ describe('ShogiSession 統合テスト（自然な操作フロー）', () => {
 
     session.undo();
 
-    // 【検証】盤面が初期状態（履歴が1つ）に戻っているか
-    expect(session.status.history.length).toBe(1);
+    // 盤面が初期状態（履歴が1つ）に戻っているか
+    expect(session.status.history).toHaveLength(1);
 
-    // 【検証】手番が先手に戻り、後手のタイマーが巻き戻って止まっているか
+    // 手番が先手に戻り、後手のタイマーが巻き戻って止まっているか
     vi.advanceTimersByTime(2000);
     expect(session.status.remainingSeconds.Gote).toBe(600);
     expect(session.status.remainingSeconds.Sente).toBe(598);
