@@ -6,7 +6,7 @@ import { useShogi } from "../../shogiCtx";
 import { setupWsEvents } from "../../../ws/wsEvents";
 
 
-const BE_URL = "ws://localhost:3000";
+const BE_URL = "ws://localhost:3000/shogi";
 
 export function SocketProvider({ children }: Readonly<{ children: React.ReactNode }>) {
   const shogiCtx = useShogi();
