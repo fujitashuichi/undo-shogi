@@ -5,7 +5,7 @@ import { initializers } from "./initializers.js";
 import type { ShogiStatus } from "#/schemas/structural/shogiSession.js";
 import type { Game } from "#/domain/value-object/Game/Game.js";
 import type { Timer } from "../Timer/Timer.js";
-import { toLogicPosition } from "../../../tools/math/toLogicPosition.js";
+import { toLogicPosition } from "../../../tools/math/convertPosition.js";
 
 
 export class ShogiSession {
