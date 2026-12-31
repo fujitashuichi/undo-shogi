@@ -1,12 +1,5 @@
-import { normalPieceKindSchema } from "@packages/shogi";
+import { normalPieceKindSchema, shogiPositionSchema } from "@packages/shogi";
 import { z } from "zod";
-
-export const shogiPositionSchema = z.object({
-  file: z.number().min(1).max(9),
-  rank: z.number().min(1).max(9)
-});
-export type ShogiPosition = z.infer<typeof shogiPositionSchema>;
-
 
 export const clientShogiMessageSchema = z.union([
   z.object({

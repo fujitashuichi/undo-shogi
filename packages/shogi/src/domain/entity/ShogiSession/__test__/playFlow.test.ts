@@ -28,7 +28,7 @@ describe('ShogiSession 統合テスト（自然な操作フロー）', () => {
     expect(session.status.remainingSeconds.Sente).toBe(597);
 
     // 先手: 7六歩（成らない：false）
-    session.movePiece({ x: 7, y: 6 }, { x: 7, y: 5 }, false);
+    session.movePiece({ file: 7, rank: 7 }, { file: 7, rank: 6 }, false);
 
     // さらに2秒経過
     vi.advanceTimersByTime(2000);
@@ -49,7 +49,7 @@ describe('ShogiSession 統合テスト（自然な操作フロー）', () => {
     session.start();
 
     // 先手: 2六歩
-    session.movePiece({ x: 7, y: 6 }, { x: 7, y: 5 }, false);
+    session.movePiece({ file: 2, rank: 7 }, { file: 2, rank: 6 }, false);
 
     // 後手: 4秒経過
     vi.advanceTimersByTime(4000);
@@ -80,7 +80,7 @@ describe('ShogiSession 統合テスト（自然な操作フロー）', () => {
 
     // 不正手エラーを伝播する
     expect(() => {
-      session.movePiece({ x: 7, y: 6 }, { x: 1, y: 1 }, false);
+      session.movePiece({ file: 2, rank: 7 }, { file: 1, rank: 1 }, false);
     }).toThrow(ShogiError);
   });
 

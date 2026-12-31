@@ -1,10 +1,9 @@
 export type { Side } from "./schemas/primitive/players.js";
-export type { Position } from "./schemas/primitive/algebraic.js";
+export { shogiPositionSchema, type Position, type ShogiPosition } from "./schemas/primitive/algebraic.js";
 export type { Handicap } from "./schemas/primitive/handicap.js";
 
 export { normalPieceKindSchema, pieceKindSchema, promotablePieceKindSchema, promotedPieceKindSchema } from "./schemas/primitive/piece.js";
 export type { NormalPieceKind, PieceKind, PromotablePieceKind, PromotedPieceKind } from "./schemas/primitive/piece.js";
-
 
 export { ShogiSession } from "./domain/entity/ShogiSession/ShogiSession.js";
 export { ShogiError } from "./domain/entity/ShogiSession/errors/ShogiError.js";
