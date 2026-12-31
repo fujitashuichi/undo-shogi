@@ -1,7 +1,7 @@
 import { logger } from "@packages/tools";
 import { onMessageEvent } from "./onMessageEvent";
 import { ShogiDeps } from "./shogiDeps.types";
-import { SocketStatusCtx, useSocketStatus } from "../contexts/socketStatus";
+import { SocketStatusCtx } from "../contexts/socketStatus";
 
 
 export const setupWsEvents = (
