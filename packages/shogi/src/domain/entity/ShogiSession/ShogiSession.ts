@@ -1,10 +1,11 @@
 import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
-import type { Position } from "#/schemas/primitive/algebraic.js";
+import type { Position, ShogiPosition } from "#/schemas/primitive/algebraic.js";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { initializers } from "./initializers.js";
 import type { ShogiStatus } from "#/schemas/structural/shogiSession.js";
 import type { Game } from "#/domain/value-object/Game/Game.js";
 import type { Timer } from "../Timer/Timer.js";
+import { toLogicPosition } from "../../../tools/math/toLogicPosition.js";
 
 
 export class ShogiSession {
@@ -59,16 +60,20 @@ export class ShogiSession {
   }
 
 
-  public readonly movePiece = (currentPos: Position, nextPos: Position, promote: boolean) => {
+  public readonly movePiece = (currentPos: ShogiPosition, nextPos: ShogiPosition, promote: boolean) => {
     shogiErrorHandler(() => {
-      this._game = this._game.movePiece(currentPos, nextPos, promote);
+      this._game = this._game.movePiece(
+        toLogicPosition(currentPos),
+        toLogicPosition(nextPos),
+        promote
+      );
       this._timer.turnSide();
     });
   }
 
-  public readonly dropPiece = (position: Position, kind: NormalPieceKind) => {
+  public readonly dropPiece = (position: ShogiPosition, kind: NormalPieceKind) => {
     shogiErrorHandler(() => {
-      this._game = this._game.dropPiece(position, kind);
+      this._game = this._game.dropPiece(toLogicPosition(position), kind);
       this._timer.turnSide();
     });
   }

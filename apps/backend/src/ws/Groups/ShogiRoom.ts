@@ -1,4 +1,4 @@
-import { ShogiError, ShogiSession, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type Position, type ShogiStatus } from "@packages/shogi";
+import { ShogiError, ShogiSession, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type Position, type ShogiStatus, type ShogiPosition } from "@packages/shogi";
 
 
 type Props = {
@@ -55,7 +55,7 @@ export class ShogiRoom {
 
 
   public readonly movePiece = (
-    currentPos: Position, nextPos: Position, promote: boolean
+    currentPos: ShogiPosition, nextPos: ShogiPosition, promote: boolean
   ): ShogiResult => {
     return this.handlePlay(
       `${this.currentSide} moved Piece.`,
@@ -64,7 +64,7 @@ export class ShogiRoom {
   }
 
   public readonly dropPiece = (
-    position: Position, piece: NormalPieceKind
+    position: ShogiPosition, piece: NormalPieceKind
   ): ShogiResult => {
     return this.handlePlay(
       `${this.currentSide} dropped Piece.`,

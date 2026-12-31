@@ -1,6 +1,5 @@
 import type { ClientShogiMessage } from "@packages/ws-messages";
 import type { ShogiResult, ShogiRoom } from "../../../../../Groups/ShogiRoom";
-import { toLogicPosition } from "./toLogicPosition";
 
 
 export const executeShogi = (
@@ -23,7 +22,7 @@ export const executeShogi = (
 
   if (command === "dropPiece") {
     const result = shogiRoom.dropPiece(
-      toLogicPosition(message.body.to),
+      message.body.to,
       message.body.kind
     );
     return onResult(result);
@@ -31,8 +30,8 @@ export const executeShogi = (
 
   if (command === "movePiece") {
     const result = shogiRoom.movePiece(
-      toLogicPosition(message.body.from),
-      toLogicPosition(message.body.to),
+      message.body.from,
+      message.body.to,
       message.body.promote
     );
     return onResult(result);
