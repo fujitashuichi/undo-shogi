@@ -18,4 +18,4 @@ const server = app.listen(port, () => {
   logger.info(`Server is running at http://localhost:${port}`);
 });
 
-const wssRegistry = new WssRegistry({ server, path: 'shogi' });
+const wssRegistry = new WssRegistry({ server, path: '/shogi' });

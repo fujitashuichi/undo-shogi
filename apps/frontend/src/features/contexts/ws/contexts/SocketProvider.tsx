@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useMemo, useRef } from "react";
 import { socketCtx } from "./socketCtx";
 import { useShogi } from "../../shogiCtx";
 import { setupWsEvents } from "../../../ws/wsEvents";
+import { logger } from "@packages/tools";
 
 
 const BE_URL = "ws://localhost:3000/shogi";

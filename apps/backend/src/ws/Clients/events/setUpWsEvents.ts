@@ -21,7 +21,8 @@ const setEvents = (
     logger.info(`client "${client.clientId}" closed.`);
   });
 
-  ws.on("error", () => {
+  ws.on("error", (err) => {
+    logger.fatal(`Error on client ${client.clientId}: ${err.name}`);
     removeClient();
   });
 

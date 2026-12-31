@@ -12,6 +12,5 @@ export const setupWssRegistry = (wssRegistry: WssRegistry) => {
     wssRegistry.clients.addClient(client);
 
     logger.info(`client "${clientId}" connected.`);
-    logger.info(`${JSON.stringify(req.headers)}`);
   });
 }
