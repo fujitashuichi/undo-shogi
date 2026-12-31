@@ -1,18 +1,20 @@
 "use client";
 
-import { SocketStatusProvider } from "@/features/contexts/ws/contexts/SocketStatusProvider";
-import { SocketStatusView } from "../features/Components/ws/SocketStatusView";
-import { ShogiErrorProvider } from "../features/contexts/gameStatus/contexts/ErrorProvider";
+import { ShogiProvider } from "@/features/shogi/ShogiProvider";
+import { ConnectButton } from "@/features/ws/Components/ConnectButton";
+import { SocketStatusView } from "@/features/ws/Components/SocketStatusView";
+import { WebSocketProvider } from "@/features/ws/WebSocketProvider";
 
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <ShogiErrorProvider>
-          <SocketStatusProvider>
+        <ShogiProvider>
+          <WebSocketProvider>
             <SocketStatusView />
-          </SocketStatusProvider>
-        </ShogiErrorProvider>
+            <ConnectButton />
+          </WebSocketProvider>
+        </ShogiProvider>
       </main>
     </div>
   );

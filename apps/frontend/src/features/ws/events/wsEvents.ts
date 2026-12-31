@@ -1,15 +1,14 @@
 import { logger } from "@packages/tools";
-import { ShogiCtx } from "../contexts/shogiCtx";
 import { onMessageEvent } from "./onMessageEvent";
+import { ShogiDeps } from "./shogiDeps.types";
+import { SocketStatusCtx } from "../contexts/socketStatus";
 
 
 export const setupWsEvents = (
   ws: WebSocket,
-  shogiCtx: ShogiCtx
+  setStatus: SocketStatusCtx["setStatus"],
+  shogiDeps: ShogiDeps
 ) => {
-  const { socketStatusCtx } = shogiCtx;
-  const { setStatus } = socketStatusCtx;
-
   ws.onopen = () => {
     setStatus("opened");
     logger.info("Connection opened successfully.");
@@ -26,6 +25,6 @@ export const setupWsEvents = (
   }
 
   ws.onmessage = (event) => {
-    onMessageEvent(event.data, shogiCtx);
+    onMessageEvent(event.data, shogiDeps);
   }
 }

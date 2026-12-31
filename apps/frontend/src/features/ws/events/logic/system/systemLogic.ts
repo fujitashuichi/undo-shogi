@@ -1,11 +1,11 @@
-import { ShogiCtx } from "../../../contexts/shogiCtx";
 import { ServerSystemMessage } from "@packages/ws-messages";
+import { ShogiDeps } from "../../shogiDeps.types";
 
 export const systemLogic = (
   message: ServerSystemMessage,
-  shogiCtx: ShogiCtx
+  shogiDeps: ShogiDeps
 ) => {
-  const { systemErrorCtx } = shogiCtx;
+  const { systemErrorCtx } = shogiDeps;
   const { setErrorName } = systemErrorCtx;
 
   setErrorName(message.errorName);

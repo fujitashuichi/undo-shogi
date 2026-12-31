@@ -1,11 +1,11 @@
-import { ShogiCtx } from "../../../contexts/shogiCtx";
 import { ServerSessionMessage } from "@packages/ws-messages";
+import { ShogiDeps } from "../../shogiDeps.types";
 
 export const sessionLogic = (
   message: ServerSessionMessage,
-  shogiCtx: ShogiCtx
+  shogiDeps: ShogiDeps
 ) => {
-  const { sessionCtx, sessionErrorCtx } = shogiCtx;
+  const { sessionCtx, sessionErrorCtx } = shogiDeps;
   const { setStatus, setSession } = sessionCtx;
   const { setErrorName } = sessionErrorCtx;
 
