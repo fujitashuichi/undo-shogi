@@ -1,11 +1,11 @@
-import { ShogiCtx } from "../../../contexts/shogiCtx";
 import { ServerShogiMessage } from "@packages/ws-messages";
+import { ShogiDeps } from "../../shogiDeps.types";
 
 export const shogiLogic = (
   message: ServerShogiMessage,
-  shogiCtx: ShogiCtx
+  shogiDeps: ShogiDeps
 ) => {
-  const { shogiErrorCtx, shogiStatusCtx } = shogiCtx;
+  const { shogiErrorCtx, shogiStatusCtx } = shogiDeps;
   const { setErrorName } = shogiErrorCtx;
   const { setStatus, setCurrentBoard, setCurrentTime } = shogiStatusCtx;
 

@@ -10,8 +10,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@packages/tools": "workspace:*",
     "@packages/shogi": "workspace:*",
+    "@packages/tools": "workspace:*",
     "@packages/ws-messages": "workspace:*",
     "next": "catalog:",
     "react": "catalog:",
@@ -22,9 +22,11 @@
     "@types/node": "^20",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "happy-dom": "catalog:",
     "eslint": "catalog:",
     "eslint-config-next": "catalog:",
+    "eslint-plugin-react": "catalog:",
+    "eslint-plugin-react-hooks": "catalog:",
+    "happy-dom": "catalog:",
     "tailwindcss": "catalog:",
     "typescript": "^5"
   }

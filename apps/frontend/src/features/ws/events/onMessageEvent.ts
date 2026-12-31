@@ -1,12 +1,12 @@
 import { logger } from "@packages/tools";
 import { serverMessageSchema } from "@packages/ws-messages";
 import { messageRouter } from "./messageRouter";
-import { ShogiCtx } from "../contexts/shogiCtx";
+import { ShogiDeps } from "./shogiDeps.types";
 
 
 export const onMessageEvent = (
   data: unknown,
-  shogiCtx: ShogiCtx
+  shogiCtx: ShogiDeps
 ) => {
   const parsed = serverMessageSchema.safeParse(data);
 

@@ -1,25 +1,25 @@
 import { logger } from "@packages/tools";
 import { ServerMessage } from "@packages/ws-messages";
-import { ShogiCtx } from "../contexts/shogiCtx";
 import { systemLogic } from "./logic/system/systemLogic";
 import { sessionLogic } from "./logic/session/sessionLogic";
 import { shogiLogic } from "./logic/shogi/shogiLogic";
+import { ShogiDeps } from "./shogiDeps.types";
 
 export const messageRouter = (
   message: ServerMessage,
-  shogiCtx: ShogiCtx
+  ShogiDeps: ShogiDeps
 ) => {
   switch (message.type) {
     case "system":
-      systemLogic(message, shogiCtx);
+      systemLogic(message, ShogiDeps);
       break;
 
     case "session":
-      sessionLogic(message, shogiCtx);
+      sessionLogic(message, ShogiDeps);
       break;
 
     case "shogi":
-      shogiLogic(message, shogiCtx);
+      shogiLogic(message, ShogiDeps);
       break;
 
 
