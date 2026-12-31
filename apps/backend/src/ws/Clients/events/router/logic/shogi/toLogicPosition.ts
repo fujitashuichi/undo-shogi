@@ -1,4 +1,4 @@
-import type { ShogiPosition } from "@packages/ws-messages";
+import type { ShogiPosition } from "@packages/shogi";
 
 export const toLogicPosition = (shogiPosition: ShogiPosition) => {
   return {
