@@ -1,5 +1,5 @@
 import type { NormalPieceKind } from "#/schemas/primitive/piece.js";
-import type { Position, ShogiPosition } from "#/schemas/primitive/algebraic.js";
+import type { ShogiPosition } from "#/schemas/primitive/algebraic.js";
 import { shogiErrorHandler } from "./errors/shogiErrorHandler.js";
 import { initializers } from "./initializers.js";
 import type { ShogiStatus } from "#/schemas/structural/shogiSession.js";

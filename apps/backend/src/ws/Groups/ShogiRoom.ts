@@ -1,4 +1,4 @@
-import { ShogiError, ShogiSession, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type Position, type ShogiStatus, type ShogiPosition } from "@packages/shogi";
+import { ShogiError, ShogiSession, type Handicap, type NormalPieceKind, type ShogiTimerOptions, type ShogiStatus, type ShogiPosition } from "@packages/shogi";
 
 
 type Props = {
